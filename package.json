@@ -4,12 +4,15 @@
   "description": "Tooling for QE showcase: Cypress and Newman included for candidate convenience.",
   "private": true,
   "scripts": {
-    "cypress:open": "cypress open",
-    "cypress:run": "cypress run",
+    "cy:open": "cypress open --config-file cypress.config.js",
+    "cy:run": "cypress run --config-file cypress.config.js",
+    "cy:run:headed": "cypress run --config-file cypress.config.js --headed",
     "newman": "newman run ./your-collection.json"
   },
   "dependencies": {
-    "cypress": "^14.5.1",
     "newman": "^6.1.2"
+  },
+  "devDependencies": {
+    "cypress": "^14.5.4"
   }
 }
